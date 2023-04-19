@@ -1,0 +1,1 @@
+![Схема БД](https://drive.google.com/file/d/1uBiy26xYOTp5Nccwbh-bLzzH1vCmkmFP/view?usp=sharing)
